@@ -43,6 +43,8 @@ a {
 
 .logo span {
   color: #1677ff;
+  margin-left: 6px;
+}
 }
 
 .navbar nav {
