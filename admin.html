@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RG Digital - Admin Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="admin-login">
+    <div class="login-card">
+      <div class="admin-logo">RG</div>
+
+      <h1>Admin Login</h1>
+      <p>RG DIGITAL SERVICES</p>
+
+      <form id="loginForm">
+        <label>Email Address</label>
+        <input type="email" id="adminEmail"
+          placeholder="Enter admin email" required>
+
+        <label>Password</label>
+        <input type="password" id="adminPassword"
+          placeholder="Enter password" required>
+
+        <button type="submit" id="loginBtn">
+          Login to Dashboard
+        </button>
+      </form>
+
+      <p id="loginMessage"></p>
+      <a href="index.html" class="back-home">← Back to Website</a>
+    </div>
+  </section>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
