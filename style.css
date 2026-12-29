@@ -772,15 +772,3 @@ footer p {
 #orderFilter:focus {
   border-color: #1677ff;
 }
-.logo {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
-
-.logo img {
-  width: 55px;
-  height: 55px;
-  object-fit: contain;
-  border-radius: 50%;
-}
