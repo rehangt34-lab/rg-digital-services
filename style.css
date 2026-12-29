@@ -169,9 +169,15 @@ a {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: 34px;
-  font-weight: 800;
+  overflow: hidden;
   margin-bottom: 25px;
+}
+
+.hero-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
 }
 
 .hero-card h2 {
